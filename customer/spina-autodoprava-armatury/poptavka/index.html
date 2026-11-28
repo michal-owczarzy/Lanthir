@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poptat – Ladislav Spína Ostrava</title>
+<meta name="description" content="Poptejte dopravu, odtah nebo průmyslové armatury.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1b2b34">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%231b2b34'/%3E%3Cpath d='M8 24V14h14v10M22 17h5l4 4v3H22' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3Ccircle cx='13' cy='26' r='2.6' fill='%23ff922b'/%3E%3Ccircle cx='27' cy='26' r='2.6' fill='%23ff922b'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/oswald-500-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/oswald-600-normal-latin.woff2" crossorigin>
+<script>
+  try {
+    var q = location.search;
+    if (!/[?&]nointro/.test(q) && !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        (/[?&]intro=1/.test(q) || (!sessionStorage.getItem('intro-ls') && !location.hash))) {
+      sessionStorage.setItem('intro-ls', '1');
+      document.documentElement.classList.add('intro-on');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script src="../js/vt.js"></script>
+<link rel="stylesheet" href="../css/styl.css">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-ground"></div></div>
+
+<div class="ribbon">Nezávazný náhled nového webu od studia <b>Lanthir</b>. Líbí se Vám? <a href="mailto:michal.owczarzy@lanthir.cz">Napište nám</a></div>
+
+<header class="hlavicka">
+  <div class="in wrap">
+    <a class="logo" href="../" data-intro-land aria-label="Ladislav Spína, autodoprava, úvod"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="d" pathLength="1" d="M3 27V11h20v16M23 16h7l6 6v5H23"/><circle class="d" pathLength="1" cx="10" cy="30" r="3.5"/><circle class="d" pathLength="1" cx="30" cy="30" r="3.5"/><rect class="f" x="7" y="15" width="12" height="8"/></svg><span class="lt"><span class="w">Ladislav Spína</span><small class="f">autodoprava · armatury · Ostrava</small></span></a>
+    <nav aria-label="Hlavní"><a href="../#co">Co potřebujete</a><a href="../#sluzby">Služby</a><a href="../#kontakt">Kontakt</a></nav>
+    <a class="btn mini" href="./" aria-current="page" data-vt="poptavka"><span data-vt-el>Poptat</span></a>
+  </div>
+</header>
+<main class="p-main wrap">
+  <div class="p-hlava">
+    <h1 data-vt-cil="poptavka" data-h>Poptat</h1>
+    <p class="lead" data-h>Napište, co potřebujete. Ozveme se s cenou a termínem.</p>
+    <p class="p-navrh" id="p-navrh" hidden data-h></p>
+    <figure class="p-foto" data-h><picture><source type="image/webp" srcset="../img/armatura-800.webp 800w, ../img/armatura-1600.webp 1600w" sizes="(max-width:900px) 92vw, 36vw"><img src="../img/armatura-800.jpg" srcset="../img/armatura-800.jpg 800w, ../img/armatura-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 36vw" width="1600" height="1066" alt="Průmyslové armatury" loading="lazy" decoding="async"></picture></figure>
+  </div>
+  <form class="p-form" id="pform" novalidate data-h data-multi="1">
+    <fieldset><legend>O co jde</legend><div class="cipy" id="co"><button type="button" class="cip" data-v="doprava" aria-pressed="false">Doprava a stěhování</button><button type="button" class="cip" data-v="odtah" aria-pressed="false">Odtah</button><button type="button" class="cip" data-v="armatury" aria-pressed="false">Armatury</button></div></fieldset>
+    
+    <label class="pole"><span>Jméno</span><input id="jmeno" autocomplete="name"></label>
+    <label class="pole"><span>Telefon</span><input id="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+    <label class="pole"><span>Popis</span><textarea id="popis" rows="4" placeholder="Podrobnosti, termín…"></textarea></label>
+    <div class="odeslat"><button class="btn" type="submit" data-kanal="sms">Poslat SMS</button><button class="btn obrys" type="submit" data-kanal="mail">Poslat e-mailem</button></div>
+  </form>
+</main>
+<footer class="pata">
+  <div class="wrap in"><p><b>Ladislav Spína – autodoprava</b> · Jana Maluchy 127/9, 700 30 Ostrava-Dubina</p><p>Fotka dodávky je z katalogu Firmy.cz, ostatní jsou ilustrační (Unsplash).</p></div>
+</footer>
+<nav class="mbar" aria-label="Rychlý kontakt"><a class="mb-tel" href="tel:+420602532946"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zavolat</a><a class="mb-cta" href="../poptavka/">Poptat</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/intro.js"></script>
+<script src="../js/web.js"></script>
+<script src="../js/spina.js"></script>
+</body>
+</html>

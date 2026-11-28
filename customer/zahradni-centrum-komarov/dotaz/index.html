@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zeptat se – Zahradní centrum Komárov</title>
+<meta name="description" content="Zeptejte se v zahradním centru v Komárově.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#20391f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%2320391f'/%3E%3Cpath d='M20 8l9 13h-5l6 9H10l6-9h-5z' fill='%237cc35f'/%3E%3Crect x='18' y='30' width='4' height='4' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/fraunces-500_800-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/karla-400_700-normal-latin.woff2" crossorigin>
+<script>
+  try {
+    var q = location.search;
+    if (!/[?&]nointro/.test(q) && !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        (/[?&]intro=1/.test(q) || (!sessionStorage.getItem('intro-zk') && !location.hash))) {
+      sessionStorage.setItem('intro-zk', '1');
+      document.documentElement.classList.add('intro-on');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script src="../js/vt.js"></script>
+<link rel="stylesheet" href="../css/styl.css">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-ground"></div></div>
+
+<div class="ribbon">Nezávazný náhled nového webu od studia <b>Lanthir</b>. Líbí se Vám? <a href="mailto:michal.owczarzy@lanthir.cz">Napište nám</a></div>
+
+<header class="hlavicka">
+  <div class="in wrap">
+    <a class="logo" href="../" data-intro-land aria-label="Zahradní centrum Komárov, úvod"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="d" pathLength="1" d="M20 4l10 13h-5l7 10H8l7-10h-5zM20 27v8"/><circle class="f" cx="31" cy="8" r="3"/></svg><span class="lt"><span class="w">Zahradní centrum</span><small class="f">Komárov · Ing. Přemysl Kulík</small></span></a>
+    <nav aria-label="Hlavní"><a href="../#sezona">Co je teď</a><a href="../#nabidka">Nabídka</a><a href="../#kontakt">Kontakt</a></nav>
+    <a class="btn mini" href="./" aria-current="page" data-vt="dotaz"><span data-vt-el>Zeptat se</span></a>
+  </div>
+</header>
+<main class="p-main wrap">
+  <div class="p-hlava">
+    <h1 data-vt-cil="dotaz" data-h>Zeptat se</h1>
+    <p class="lead" data-h>Ptejte se na cokoli: jestli už jsou jahody, kolik stojí stromky, nebo co zasadit. Ozveme se.</p>
+    
+    <figure class="p-foto" data-h><picture><source type="image/webp" srcset="../img/kvetiny-800.webp 800w, ../img/kvetiny-1600.webp 1600w" sizes="(max-width:900px) 92vw, 36vw"><img src="../img/kvetiny-800.jpg" srcset="../img/kvetiny-800.jpg 800w, ../img/kvetiny-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 36vw" width="1600" height="1200" alt="Květiny v zahradním centru" loading="lazy" decoding="async"></picture></figure>
+  </div>
+  <form class="p-form" id="pform" novalidate data-h data-multi="1">
+    <fieldset><legend>Na co se ptáte</legend><div class="cipy" id="co"><button type="button" class="cip" data-v="jahody" aria-pressed="false">Jahody</button><button type="button" class="cip" data-v="stromky" aria-pressed="false">Vánoční stromky</button><button type="button" class="cip" data-v="dyne" aria-pressed="false">Dýně</button><button type="button" class="cip" data-v="stromy" aria-pressed="false">Stromy a keře</button><button type="button" class="cip" data-v="levandule" aria-pressed="false">Levandule</button><button type="button" class="cip" data-v="jine" aria-pressed="false">Něco jiného</button></div></fieldset>
+    
+    <label class="pole"><span>Jméno</span><input id="jmeno" autocomplete="name"></label>
+    <label class="pole"><span>Telefon</span><input id="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+    <label class="pole"><span>Popis</span><textarea id="popis" rows="4" placeholder="Vaše otázka…"></textarea></label>
+    <div class="odeslat"><button class="btn" type="submit" data-kanal="sms">Poslat SMS</button><button class="btn obrys" type="submit" data-kanal="mail">Poslat e-mailem</button></div>
+  </form>
+</main>
+<footer class="pata">
+  <div class="wrap in"><p><b>Zahradní centrum – Ing. Přemysl Kulík, Ph.D.</b> · U Tratě 254/17, 747 70 Opava-Komárov</p><p>Fotka levandule je z profilu zahradního centra, ostatní jsou ilustrační (Unsplash).</p></div>
+</footer>
+<nav class="mbar" aria-label="Rychlý kontakt"><a class="mb-tel" href="tel:+420608712530"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zavolat</a><a class="mb-cta" href="../dotaz/">Zeptat se</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/intro.js"></script>
+<script src="../js/web.js"></script>
+<script src="../js/kulik.js"></script>
+</body>
+</html>

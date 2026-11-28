@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rezervovat – Studio BLACK</title>
+<meta name="description" content="Rezervujte nehty nebo permanentní make-up ve Studiu BLACK.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230d0d0f'/%3E%3Cpath d='M15 30V16a5 5 0 0 1 10 0v14z' fill='%23e8c26e'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/inter-400_700-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/syne-600_800-normal-latin.woff2" crossorigin>
+<script>
+  try {
+    var q = location.search;
+    if (!/[?&]nointro/.test(q) && !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        (/[?&]intro=1/.test(q) || (!sessionStorage.getItem('intro-sb') && !location.hash))) {
+      sessionStorage.setItem('intro-sb', '1');
+      document.documentElement.classList.add('intro-on');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script src="../js/vt.js"></script>
+<link rel="stylesheet" href="../css/styl.css">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-ground"></div></div>
+
+<div class="ribbon">Nezávazný náhled nového webu od studia <b>Lanthir</b>. Líbí se Vám? <a href="mailto:michal.owczarzy@lanthir.cz">Napište nám</a></div>
+
+<header class="hlavicka">
+  <div class="in wrap">
+    <a class="logo" href="../" data-intro-land aria-label="Studio BLACK, úvod"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="d" pathLength="1" d="M13 35V15a7 7 0 0 1 14 0v20zM13 24h14"/><circle class="f" cx="20" cy="9" r="2.6"/></svg><span class="lt"><span class="w">Studio BLACK</span><small class="f">nehty a permanentní make-up</small></span></a>
+    <nav aria-label="Hlavní"><a href="../#nehty">Navrhněte si nehty</a><a href="../#sluzby">Služby</a><a href="../#kontakt">Kontakt</a></nav>
+    <a class="btn mini" href="./" aria-current="page" data-vt="rezervace"><span data-vt-el>Rezervovat</span></a>
+  </div>
+</header>
+<main class="p-main wrap">
+  <div class="p-hlava">
+    <h1 data-vt-cil="rezervace" data-h>Rezervovat</h1>
+    <p class="lead" data-h>Napište, co si přejete a kdy se Vám to hodí. Ozveme se a potvrdíme termín.</p>
+    <p class="p-navrh" id="p-navrh" hidden data-h></p>
+    <figure class="p-foto" data-h><picture><source type="image/webp" srcset="../img/nehty-800.webp 800w, ../img/nehty-1600.webp 1600w" sizes="(max-width:900px) 92vw, 36vw"><img src="../img/nehty-800.jpg" srcset="../img/nehty-800.jpg 800w, ../img/nehty-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 36vw" width="1600" height="1141" alt="Nehty se zdobením" loading="lazy" decoding="async"></picture></figure>
+  </div>
+  <form class="p-form" id="pform" novalidate data-h data-multi="1">
+    <fieldset><legend>Co si přejete</legend><div class="cipy" id="co"><button type="button" class="cip" data-v="gel" aria-pressed="false">Gelové nehty</button><button type="button" class="cip" data-v="gellak" aria-pressed="false">Gel lak</button><button type="button" class="cip" data-v="doplneni" aria-pressed="false">Doplnění</button><button type="button" class="cip" data-v="pmu" aria-pressed="false">Permanentní make-up</button></div></fieldset>
+    
+    <label class="pole"><span>Jméno</span><input id="jmeno" autocomplete="name"></label>
+    <label class="pole"><span>Telefon</span><input id="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+    <label class="pole"><span>Popis</span><textarea id="popis" rows="4" placeholder="Kdy se Vám to hodí…"></textarea></label>
+    <div class="odeslat"><button class="btn" type="submit" data-kanal="sms">Poslat SMS</button><button class="btn obrys" type="submit" data-kanal="mail">Poslat e-mailem</button></div>
+  </form>
+</main>
+<footer class="pata">
+  <div class="wrap in"><p><b>Studio BLACK – Martina Foltýnková</b> · Šilheřovická 523/6, 725 29 Ostrava-Petřkovice</p><p>Fotka týmu je z profilu studia, ostatní jsou ilustrační (Unsplash).</p></div>
+</footer>
+<nav class="mbar" aria-label="Rychlý kontakt"><a class="mb-tel" href="tel:+420724034234"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zavolat</a><a class="mb-cta" href="../rezervace/">Rezervovat</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/intro.js"></script>
+<script src="../js/web.js"></script>
+<script src="../js/black.js"></script>
+</body>
+</html>

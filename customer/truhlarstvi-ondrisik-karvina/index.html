@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Truhlářství Vladimír Ondrišík – nábytek na míru, Karviná</title>
+<meta name="description" content="Zakázková výroba nábytku v Karviné: kuchyně, obývací pokoje, ložnice, dětské pokoje a vestavěné skříně. Truhlářství Vladimír Ondrišík.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d3a32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%231d3a32'/%3E%3Crect x='9' y='9' width='22' height='22' fill='none' stroke='%23c99a5b' stroke-width='2.6'/%3E%3Cpath d='M20 9v22' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="fonts/libre-caslon-display-400-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/work-sans-400_700-normal-latin.woff2" crossorigin>
+<script>
+  try {
+    var q = location.search;
+    if (!/[?&]nointro/.test(q) && !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        (/[?&]intro=1/.test(q) || (!sessionStorage.getItem('intro-vo') && !location.hash))) {
+      sessionStorage.setItem('intro-vo', '1');
+      document.documentElement.classList.add('intro-on');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script src="js/vt.js"></script>
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-ground"></div></div>
+
+<div class="ribbon">Nezávazný náhled nového webu od studia <b>Lanthir</b>. Líbí se Vám? <a href="mailto:michal.owczarzy@lanthir.cz">Napište nám</a></div>
+
+<header class="hlavicka">
+  <div class="in wrap">
+    <a class="logo" href="./" data-intro-land aria-label="Truhlářství Vladimír Ondrišík, úvod"><svg viewBox="0 0 40 40" aria-hidden="true"><rect class="d" pathLength="1" x="5" y="4" width="30" height="32"/><path class="d" pathLength="1" d="M15 4v32M25 4v32M5 26h30"/><circle class="f" cx="22" cy="16" r="1.8"/></svg><span class="lt"><span class="w">Ondrišík</span><small class="f">truhlářství · Karviná</small></span></a>
+    <nav aria-label="Hlavní"><a href="#skrin">Skříň na míru</a><a href="#vyrabime">Co vyrábíme</a><a href="#kontakt">Kontakt</a></nav>
+    <a class="btn mini" href="poptavka/" data-vt="poptavka"><span data-vt-el>Poptat</span></a>
+  </div>
+</header><main>
+  <section class="hero v-banner" aria-labelledby="h-uvod">
+    <div class="wrap hb-txt"><h1 id="h-uvod" data-h>Nábytek na&nbsp;míru z&nbsp;Karviné</h1><p class="lead" data-h>Truhlářství Vladimír Ondrišík. Kuchyně, obývací pokoje, ložnice, dětské pokoje a vestavěné skříně. Specializujeme se na interiéry, po dohodě uděláme i exteriér.</p><div class="akce" data-h><a class="btn" href="poptavka/" data-vt="poptavka"><span data-vt-el>Poptat</span> <svg class="sip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn obrys num" href="tel:+420737840522">737 840 522</a></div><p class="stav" data-h><span class="tecka"></span><span class="stav-text">Po–pá 8–16</span></p><ul class="duvera" data-h><li><b>5,0</b><span>hodnocení</span></li><li><b>interiéry</b><span>i exteriéry</span></li></ul></div>
+    <figure class="hero-foto wrap" data-h><picture><source type="image/webp" srcset="img/kuchyne-800.webp 800w, img/kuchyne-1600.webp 1600w" sizes="(max-width:900px) 92vw, 100vw"><img src="img/kuchyne-800.jpg" srcset="img/kuchyne-800.jpg 800w, img/kuchyne-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 100vw" width="1600" height="1064" alt="Kuchyň se zelenými obklady a dřevěnou pracovní deskou" fetchpriority="high"></picture></figure>
+  </section>
+  <section class="skrin sekce wrap" id="skrin" aria-labelledby="h-sk">
+    <div class="sek-hlava" data-r><h2 id="h-sk">Vestavěná skříň do výklenku</h2><p class="sek-lead">Zadejte šířku a výšku místa. Ukážeme, kolik posuvných dveří a polic se vejde. Přesně zaměříme u Vás.</p></div>
+    <div class="sk-box" data-r>
+      <div class="sk-ovl">
+        <label class="pole"><span>Šířka: <b id="s-s-v">240</b> cm</span><input type="range" id="s-s" min="100" max="400" step="10" value="240"></label>
+        <label class="pole"><span>Výška: <b id="s-v-v">250</b> cm</span><input type="range" id="s-v" min="200" max="280" step="5" value="250"></label>
+        <fieldset><legend>Dveře</legend><div class="cipy" id="s-dvere"><button type="button" class="cip" data-d="posuv" aria-pressed="true">Posuvné</button><button type="button" class="cip" data-d="kridla" aria-pressed="false">Křídlové</button></div></fieldset>
+        <p class="s-vysl" id="s-vysl">3 posuvné dveře po 80 cm</p>
+        <a class="btn" id="s-obj" href="poptavka/?co=skrin" data-vt="poptavka"><span data-vt-el>Poptat skříň</span> <svg class="sip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <svg class="sk-svg" viewBox="0 0 420 320" role="img" aria-label="Náčrt skříně"><rect class="sk-zed" x="0" y="0" width="420" height="320"/><g id="s-g"></g></svg>
+    </div>
+  </section>
+<section class="sekce wrap sl-rady" id="vyrabime" aria-labelledby="h-vy"><div class="sek-hlava" data-r><h2 id="h-vy">Co vyrábíme</h2></div><div class="rady"><article class="rada" data-r><figure data-par><picture><source type="image/webp" srcset="img/kuchyne2-800.webp 800w, img/kuchyne2-1600.webp 1600w" sizes="(max-width:900px) 92vw, 44vw"><img src="img/kuchyne2-800.jpg" srcset="img/kuchyne2-800.jpg 800w, img/kuchyne2-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 44vw" width="1600" height="2400" alt="Kuchyňská linka" loading="lazy" decoding="async"></picture></figure><div><h3>Kuchyně</h3><p>Na míru místnosti, se spotřebiči i bez nich.</p></div></article><article class="rada" data-r><figure data-par><picture><source type="image/webp" srcset="img/satna-800.webp 800w, img/satna-1600.webp 1600w" sizes="(max-width:900px) 92vw, 44vw"><img src="img/satna-800.jpg" srcset="img/satna-800.jpg 800w, img/satna-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 44vw" width="1600" height="1200" alt="Šatna s policemi" loading="lazy" decoding="async"></picture></figure><div><h3>Vestavěné skříně a šatny</h3><p>Do výklenku, pod šikminu, s posuvnými i křídlovými dveřmi.</p></div></article><article class="rada" data-r><figure data-par><picture><source type="image/webp" srcset="img/loznice-800.webp 800w, img/loznice-1600.webp 1600w" sizes="(max-width:900px) 92vw, 44vw"><img src="img/loznice-800.jpg" srcset="img/loznice-800.jpg 800w, img/loznice-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 44vw" width="1600" height="1066" alt="Ložnice s vestavěnou skříní" loading="lazy" decoding="async"></picture></figure><div><h3>Ložnice, obývací a dětské pokoje</h3><p>Celý pokoj tak, aby k sobě všechno sedělo.</p></div></article></div></section>
+  <section class="recenze" aria-labelledby="h-rec">
+    <div class="wrap in"><h2 id="h-rec" data-r>Co píšou zákazníci</h2><blockquote data-r class="r1"><p>„Naprostá spokojenost.“</p><cite>zákazník na Firmy.cz</cite></blockquote></div>
+  </section>
+  <section class="kontakt" id="kontakt" aria-labelledby="h-kontakt">
+    <div class="wrap in">
+      <div data-r><h2 id="h-kontakt">Kontakt</h2><p class="k-tel"><a class="num" href="tel:+420737840522">737 840 522</a></p><p><a class="odkaz" href="mailto:v.ondrisik@seznam.cz">v.ondrisik@seznam.cz</a></p></div>
+      <dl class="udaje" data-r><div><dt>Dílna</dt><dd>Závodní 1626/13, Karviná-Nové Město</dd></div><div><dt>Otevřeno</dt><dd>po–pá 8–16</dd></div><div><dt>Vyrábíme</dt><dd>interiéry, po dohodě exteriéry</dd></div><div><dt>Mapa</dt><dd><a class="odkaz" href="https://mapy.com/cs/?source=firm&amp;id=2638393" target="_blank" rel="noopener">Otevřít v Mapy.com</a></dd></div></dl>
+    </div>
+  </section>
+</main>
+
+<footer class="pata">
+  <div class="wrap in"><p><b>Truhlářství Vladimír Ondrišík</b> · Závodní 1626/13, 735 06 Karviná-Nové Město</p><p>Fotka kuchyně je z katalogu Firmy.cz, ostatní jsou ilustrační (Unsplash).</p></div>
+</footer>
+<nav class="mbar" aria-label="Rychlý kontakt"><a class="mb-tel" href="tel:+420737840522"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zavolat</a><a class="mb-cta" href="poptavka/">Poptat</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/web.js"></script>
+<script src="js/ondrisik.js"></script>
+</body>
+</html>
