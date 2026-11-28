@@ -352,6 +352,11 @@ h1,h2,h3{font-family:var(--display);font-weight:var(--w-disp,700);letter-spacing
 @media (max-width:680px){.sl-karty{grid-template-columns:1fr}}
 
 picture{display:contents}
+.hlavicka .btn.mini{flex:none}
+@media (max-width:400px){.hlavicka .logo{font-size:18px}.hlavicka .btn.mini{padding:0 14px;font-size:15px}}
+.logo{min-height:44px}
+.drobky a{display:inline-block;padding:10px 4px;margin:-10px -4px}
+a.odkaz{display:inline-block;padding:10px 0;margin:-10px 0}
 .duvera{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:22px;padding-top:18px;border-top:2px solid var(--line)}
 .duvera li{display:flex;align-items:baseline;gap:8px}
 .duvera b{font:var(--w-disp,700) clamp(1.3rem,1.1rem + .6vw,1.7rem)/1 var(--display)}
@@ -365,13 +370,13 @@ a,button,.cip,[role=button]{cursor:pointer}
   .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 16px;border-radius:10px;font-weight:700;text-decoration:none}
   .mb-tel{background:rgba(255,255,255,.12);color:#fff}
   .mb-tel svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
-  .mb-cta{background:var(--acc);color:var(--na-acc,#fff)}
+  .mb-cta{background:var(--mbar-cta,var(--acc));color:var(--mbar-cta-ink,var(--na-acc,#fff))}
   body{padding-bottom:84px}
   .toast{bottom:96px}
 }
 @media (prefers-reduced-motion:reduce){.mbar{transition:none}}
 
-.hero h1{font-size:clamp(2.8rem,1.4rem + 4.6vw,5.8rem);line-height:.95;text-transform:uppercase}
+.hero h1{font-size:clamp(2.1rem,1rem + 5vw,5.8rem);line-height:.95;text-transform:uppercase}
 .stk-box{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:clamp(28px,4vw,48px)}
 .kby{display:grid;gap:8px}
 .kb{display:flex;gap:14px;align-items:flex-start;min-height:56px;padding:14px 18px;border-radius:var(--r-box);background:var(--bila);border:2px solid transparent;cursor:pointer;transition:border-color .2s}

@@ -13,7 +13,7 @@ var F = { tel: '+420603917117', mail: 'Helena.Helanova@seznam.cz', predmet: 'Rez
   }
   kroky.forEach(function (li) { li.addEventListener('click', function () { nastav(+li.dataset.i); }); li.setAttribute('tabindex', '0'); li.addEventListener('keydown', function (e) { if (e.key === 'Enter') nastav(+li.dataset.i); }); });
   nastav(0);
-  if (!W.hasG || W.RM) return;
+  if (!W.hasG || W.RM || matchMedia('(max-width:900px)').matches) return;
   ScrollTrigger.create({ trigger: '.os-box', start: 'top 60%', end: 'bottom 40%', onUpdate: function (s) { nastav(Math.min(5, Math.floor(s.progress * 6))); } });
 })();
 

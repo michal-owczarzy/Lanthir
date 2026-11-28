@@ -9,13 +9,16 @@ var F = { tel: '+420773683078', mail: 'opravavozidel@seznam.cz', predmet: 'Objed
   var ids = ['r-km0', 'r-km1', 'r-int', 'r-let', 'r-rok'];
   function f(n) { return Math.round(n).toLocaleString('cs-CZ'); }
   function pocitej() {
-    var v = ids.map(function (i) { return +document.getElementById(i).value || 0; }), zbKm = v[0] + v[2] - v[1], rokDo = v[4] + v[3], zbLet = rokDo - new Date().getFullYear();
+    var v = ids.map(function (i) { return +document.getElementById(i).value || 0; }), st0 = document.getElementById('r-stav'), t0 = document.getElementById('r-t'), rokTed = new Date().getFullYear();
+    if (v[1] < v[0]) { st0.textContent = 'Zkontrolujte kilometry'; st0.className = 'rv-c'; t0.textContent = 'Kilometry teď musí být víc než kilometry při výměně.'; return; }
+    if (v[4] < 1980 || v[4] > rokTed || v[2] < 1000 || v[3] < 1) { st0.textContent = 'Doplňte údaje'; st0.className = 'rv-c'; t0.textContent = 'Zadejte rok výměny (třeba 2021), interval v kilometrech a v letech ze servisní knížky.'; return; }
+    var zbKm = v[0] + v[2] - v[1], rokDo = v[4] + v[3], zbLet = rokDo - new Date().getFullYear();
     var podil = Math.max(Math.min(1, (v[1] - v[0]) / (v[2] || 1)), Math.min(1, 1 - zbLet / (v[3] || 1))), st = document.getElementById('r-stav'), t = document.getElementById('r-t');
     if (zbKm <= 0 || zbLet < 0) { st.textContent = 'Je čas na výměnu'; t.textContent = zbKm <= 0 ? 'Interval jste přejeli o ' + f(-zbKm) + ' km.' : 'Uplynulo víc let, než výrobce povoluje.'; }
     else { st.textContent = 'zbývá ' + f(zbKm) + ' km'; t.textContent = 'Nejpozději v roce ' + rokDo + ', co nastane dřív.'; }
     st.className = 'rv-c' + (podil >= 1 ? ' zle' : podil > .85 ? ' tesne' : '');
     var p = document.getElementById('r-pas'); p.style.strokeDashoffset = String(1 - Math.max(.05, 1 - podil));
-    document.getElementById('r-obj').href = 'objednat/?co=rozvody&rozvody=' + encodeURIComponent('tachometr ' + f(v[1]) + ' km, poslední výměna při ' + f(v[0]) + ' km');
+    document.getElementById('r-obj').href = 'objednat/?co=rozvody&rozvody=' + encodeURIComponent('tachometr ' + f(v[1]) + ' km, poslední výměna při ' + f(v[0]) + ' km v roce ' + v[4]);
   }
   ids.forEach(function (i) { document.getElementById(i).addEventListener('input', pocitej); }); pocitej();
 })();

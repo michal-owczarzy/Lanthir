@@ -75,6 +75,7 @@ html.intro-on.intro-landed [data-intro-land]{opacity:1;transition:opacity .25s e
 .sk-t{font:600 13px var(--text);fill:var(--muted)}
 @media (min-width:901px){.recenze .in{grid-template-columns:1fr}.recenze blockquote{max-width:760px}}
 @media (max-width:900px){.sk-box{grid-template-columns:1fr}}
+:root{--mbar-cta:#c99a5b;--mbar-cta-ink:#1b2622}
 
 h1,h2,h3{font-family:var(--display);font-weight:var(--w-disp,700);letter-spacing:var(--tr-disp,-.025em);line-height:1.03;text-wrap:balance}
 .hlavicka{position:sticky;top:0;z-index:40;background:var(--hl-bg,var(--bg));color:var(--hl-ink,var(--ink));view-transition-name:hlavicka}
@@ -254,6 +255,11 @@ h1,h2,h3{font-family:var(--display);font-weight:var(--w-disp,700);letter-spacing
 @media (max-width:680px){.sl-mriz,.sl-mriz.n3,.sl-mriz.n5{grid-template-columns:1fr}.sl-mriz.n4 article:nth-child(4){grid-template-columns:1fr}.sz li{grid-template-columns:1fr}}
 
 picture{display:contents}
+.hlavicka .btn.mini{flex:none}
+@media (max-width:400px){.hlavicka .logo{font-size:18px}.hlavicka .btn.mini{padding:0 14px;font-size:15px}}
+.logo{min-height:44px}
+.drobky a{display:inline-block;padding:10px 4px;margin:-10px -4px}
+a.odkaz{display:inline-block;padding:10px 0;margin:-10px 0}
 .duvera{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:22px;padding-top:18px;border-top:2px solid var(--line)}
 .duvera li{display:flex;align-items:baseline;gap:8px}
 .duvera b{font:var(--w-disp,700) clamp(1.3rem,1.1rem + .6vw,1.7rem)/1 var(--display)}
@@ -267,7 +273,7 @@ a,button,.cip,[role=button]{cursor:pointer}
   .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 16px;border-radius:10px;font-weight:700;text-decoration:none}
   .mb-tel{background:rgba(255,255,255,.12);color:#fff}
   .mb-tel svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
-  .mb-cta{background:var(--acc);color:var(--na-acc,#fff)}
+  .mb-cta{background:var(--mbar-cta,var(--acc));color:var(--mbar-cta-ink,var(--na-acc,#fff))}
   body{padding-bottom:84px}
   .toast{bottom:96px}
 }

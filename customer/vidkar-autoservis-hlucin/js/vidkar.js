@@ -10,7 +10,7 @@ var F = { tel: '+420732817284', mail: 'd.schebestik@seznam.cz', predmet: 'Poptá
   function nastav(anim) {
     var vs = box.querySelectorAll('input'), n = 0, chybi = [];
     vs.forEach(function (i) {
-      var ok = i.checked; if (ok) n++; else chybi.push(K[+i.value].replace('?', '').toLowerCase());
+      var ok = i.checked; if (ok) n++; else chybi.push(K[+i.value].replace('?', '').replace(/^\S+/, function (w) { return w.toLowerCase(); }));
       ['c-' + i.dataset.cast, 'c-' + i.dataset.cast + '2'].forEach(function (id) { var e = document.getElementById(id); if (e) e.classList.toggle('ok', ok); });
     });
     document.getElementById('v-n').textContent = n;

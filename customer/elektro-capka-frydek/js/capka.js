@@ -9,15 +9,17 @@ var F = { tel: '+420603517884', mail: 'capkaelektro@seznam.cz', predmet: 'Objedn
   var d = new Date(); pos.value = (d.getFullYear() - 3) + '-' + ('0' + (d.getMonth() + 1)).slice(-2); var cur = 0;
   function let_(n) { return n + (n === 1 ? ' rok' : n < 5 ? ' roky' : ' let'); }
   function pocitej() {
-    var p = P[cur], s = pos.value.split('-'), od = new Date(+s[0], +s[1] - 1, 1), dalsi = new Date(od.getFullYear() + p[2], od.getMonth(), 1), n = new Date();
-    var celk = dalsi - od, zbyva = dalsi - n, podil = Math.min(1, Math.max(0, 1 - zbyva / celk));
+    var p = P[cur], s = (pos.value || '').split('-');
+    if (s.length < 2 || !(+s[0] > 1950)) { document.getElementById('r-lhuta').textContent = let_(p[2]); document.getElementById('r-dalsi').textContent = 'zadejte datum poslední revize'; document.getElementById('r-t').textContent = ''; return; }
+    var od = new Date(+s[0], +s[1] - 1, 1), dalsi = new Date(od.getFullYear() + p[2], od.getMonth(), 1), n = new Date(), konec = new Date(dalsi.getFullYear(), dalsi.getMonth() + 1, 1);
+    var celk = dalsi - od, zbyva = konec - n, tentoMesic = n >= dalsi && n < konec, podil = Math.min(1, Math.max(0, 1 - zbyva / celk));
     document.getElementById('r-lhuta').textContent = let_(p[2]); document.getElementById('r-dalsi').textContent = 'příští revize ' + (dalsi.getMonth() + 1) + '/' + dalsi.getFullYear();
-    document.getElementById('r-t').textContent = zbyva < 0 ? 'Revize už propadla. Objednejte se co nejdřív.' : zbyva < 15552e6 ? 'Revize propadá do půl roku. Je čas se objednat.' : 'Máte čas, ale termín si poznamenejte.';
+    document.getElementById('r-t').textContent = tentoMesic ? 'Revize propadá tento měsíc. Objednejte se hned.' : zbyva < 0 ? 'Revize už propadla. Objednejte se co nejdřív.' : zbyva < 15552e6 ? 'Revize propadá do půl roku. Je čas se objednat.' : 'Máte čas, ale termín si poznamenejte.';
     var k = document.getElementById('r-kruh'); k.style.strokeDashoffset = String(1 - podil); k.classList.toggle('zle', zbyva < 15552e6);
-    document.getElementById('r-obj').href = 'objednat/?co=revize&prostory=' + encodeURIComponent(p[1].toLowerCase());
+    document.getElementById('r-obj').href = 'objednat/?co=revize&prostory=' + encodeURIComponent(p[1].toLowerCase() + ', poslední revize ' + (+s[1]) + '/' + s[0]);
   }
   document.querySelector('.rev-ovl .cipy').addEventListener('click', function (e) { var b = e.target.closest('.pr'); if (!b) return; this.querySelectorAll('.pr').forEach(function (z) { z.setAttribute('aria-pressed', String(z === b)); }); cur = +b.dataset.i; pocitej(); });
-  pos.addEventListener('change', pocitej); pocitej();
+  pos.addEventListener('change', pocitej); pos.addEventListener('input', pocitej); pocitej();
 })();
 
 /* a7: mobilní lišta se ukáže po odjetí z úvodu; karty najíždějí ve vlně */
