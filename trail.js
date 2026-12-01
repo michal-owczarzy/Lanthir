@@ -28,7 +28,7 @@
   if (!ctx) { host.remove(); return; }
 
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const STOPS = ['sluzby', 'reference', 'cenik', 'postup', 'dalsi-sluzby', 'about', 'faq', 'kontakt'];
+  const STOPS = ['sluzby', 'reference', 'cenik', 'postup', 'about', 'faq', 'kontakt'];
   const FONT = '"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace';
   const HEAD = '@#8S0Xx';     /* the resting head, brightest first: the hero's ramp */
   const BOIL = '@#8S0Xx+=';   /* what the head churns through while it draws */

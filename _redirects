@@ -20,3 +20,9 @@
 /sprava-webu/          /    301
 /monitoring-webu       /    301
 /monitoring-webu/      /    301
+
+# Observabilita už Lanthir nenabízí: podstránka je smazaná a stará adresa
+# vede na hlavní stránku.
+/observabilita         /    301
+/observabilita/        /    301
+/observabilita/*       /    301

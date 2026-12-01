@@ -29,8 +29,6 @@
 
 
 
-/observabilita/*
-  Content-Type: text/html; charset=utf-8
 
 /admin/*
   X-Robots-Tag: noindex, nofollow, noarchive

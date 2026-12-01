@@ -1759,7 +1759,7 @@ body.no-scroll .cc.on { transform: translate3d(-50%, calc(100% + 24px), 0); }
   .hero-copy .row .btn { padding-inline: 26px; }
 }
 
-/* The narrowest phones: a long label ("Więcej o obserwowalności") may not
+/* The narrowest phones: a long label may not
    fit a 320px screen on one line, so a button may wrap rather than push the
    page sideways. */
 @media (max-width: 400px) {
