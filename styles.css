@@ -802,7 +802,6 @@ body.ready .hero-cue { opacity: 1; }
   background: var(--spark);
   /* live = running: the mark's green, no glow */
 }
-.ref--live { border-color: rgba(53,214,232,.26); }
 /* a concept is a sample, not a client: same pill, no signal colour */
 .ref-badge--concept { border-color: rgba(238,244,255,.2); background: transparent; color: var(--dim); }
 .ref-badge--concept::before { background: var(--dim); }
