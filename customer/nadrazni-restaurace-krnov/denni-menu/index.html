@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Denní menu – Nádražní restaurace</title>
+<meta name="description" content="Polední menu každý všední den. Polévka a výběr hlavních jídel.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#10233f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%2310233f'/%3E%3Crect x='8' y='6' width='24' height='22' rx='5' fill='%23ffcf3f'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/archivo-400_700-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/archivo-black-400-normal-latin.woff2" crossorigin>
+<script>
+  try {
+    var q = location.search;
+    if (!/[?&]nointro/.test(q) && !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        (/[?&]intro=1/.test(q) || (!sessionStorage.getItem('intro-nr8') && !location.hash))) {
+      sessionStorage.setItem('intro-nr8', '1');
+      document.documentElement.classList.add('intro-on');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script src="../js/vt.js"></script>
+<link rel="stylesheet" href="../css/styl.css">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-ground"></div></div>
+
+<div class="ribbon">Nezávazný náhled nového webu od studia <b>Lanthir</b>. Líbí se Vám? <a href="mailto:michal.owczarzy@lanthir.cz">Napište nám</a></div>
+
+<header class="hlavicka">
+  <div class="in wrap">
+    <a class="logo" href="../" data-intro-land aria-label="Nádražní restaurace, úvod"><svg viewBox="0 0 40 40" aria-hidden="true"><rect class="d" pathLength="1" x="8" y="6" width="24" height="22" rx="5"/><path class="d" pathLength="1" d="M8 18h24M14 28l-4 6M26 28l4 6"/><circle class="f" cx="14" cy="23" r="2"/><circle class="f" cx="26" cy="23" r="2"/></svg><span class="lt"><span class="w">Nádražní restaurace</span><small class="f">restaurace u nádraží v Krnově</small></span></a>
+    <nav aria-label="Hlavní"><button type="button" class="nav-sl akt" popovertarget="menu-sluzby">Služby <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5"/></svg></button><a href="../blog/">Blog</a><a href="../o-nas/">O nás</a><a href="../#kontakt">Kontakt</a></nav>
+    <a class="btn mini" href="../poptavka/" data-vt="poptavka"><span data-vt-el>Poptávka</span></a>
+    <button type="button" class="menu-btn" popovertarget="menu-mobil" aria-label="Otevřít menu"><span></span><span></span></button>
+  </div>
+  <div class="pop-sluzby" id="menu-sluzby" popover><a href="../snidane/"><b>Snídaně</b><span>V pracovní dny už od rána.</span></a><a href="../denni-menu/" aria-current="page"><b>Denní menu</b><span>Polévka a hlavní jídlo každý den jinak.</span></a><a href="../minutky/"><b>Hotová jídla a minutky</b><span>Z jídelního lístku na objednávku.</span></a><a href="../oslavy/"><b>Oslavy a svatby</b><span>Narozeniny, svatby a rodinné oslavy.</span></a><a href="../srazy/"><b>Srazy spolužáků</b><span>Školní srazy po letech.</span></a><a href="../smutecni-hostiny/"><b>Smuteční hostiny</b><span>Klidné posezení po pohřbu.</span></a></div>
+  <div class="pop-mobil" id="menu-mobil" popover><p class="pm-n">Služby</p><a href="../snidane/">Snídaně</a><a href="../denni-menu/">Denní menu</a><a href="../minutky/">Hotová jídla a minutky</a><a href="../oslavy/">Oslavy a svatby</a><a href="../srazy/">Srazy spolužáků</a><a href="../smutecni-hostiny/">Smuteční hostiny</a><a href="../blog/">Blog</a><a href="../o-nas/">O nás</a><a href="../#kontakt">Kontakt</a><a class="btn" href="../poptavka/">Nezávazná poptávka</a></div>
+</header>
+<main>
+  <section class="s-hero wrap">
+    <div>
+      <nav class="drobky" aria-label="Drobečková navigace"><a href="../">Úvod</a> <span aria-hidden="true">›</span> <span aria-current="page">Denní menu</span></nav>
+      <h1 data-vt-cil="denni-menu" data-h>Denní menu</h1>
+      <p class="lead" data-h>Polední menu každý všední den. Polévka a výběr hlavních jídel.</p>
+      <div class="akce" data-h>
+        <a class="btn" href="../poptavka/?s=denni-menu" data-vt="poptavka"><span data-vt-el>Nezávazná poptávka</span> <svg class="sip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn obrys num" href="tel:+420725546735">725 546 735</a>
+      </div>
+    </div>
+    <figure class="s-foto" data-h><picture><source type="image/webp" srcset="../img/polevka-800.webp 800w, ../img/polevka-1600.webp 1600w" sizes="(max-width:900px) 92vw, 46vw"><img src="../img/polevka-800.jpg" srcset="../img/polevka-800.jpg 800w, ../img/polevka-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 46vw" width="1600" height="1067" alt="Polévka" fetchpriority="high"></picture></figure>
+  </section>
+  <section class="s-obsah">
+    <div class="wrap in">
+      <div class="s-txt" data-r><h2>Oběd za rozumné peníze</h2><p>Každý den jiné menu. Hotová jídla i výběr z jídelního lístku.</p></div>
+      <ol class="kroky"><li data-r><b>Poledne</b><span>Menu od rána připravené.</span></li><li data-r><b>Polévka</b><span>Vždy.</span></li><li data-r><b>Hlavní jídlo</b><span>Na výběr.</span></li><li data-r><b>Zpátky</b><span>Do práce.</span></li></ol>
+    </div>
+  </section>
+  <section class="s-fotky wrap"><figure data-r><picture><source type="image/webp" srcset="../img/gulas-800.webp 800w, ../img/gulas-1600.webp 1600w" sizes="(max-width:900px) 92vw, 40vw"><img src="../img/gulas-800.jpg" srcset="../img/gulas-800.jpg 800w, ../img/gulas-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 40vw" width="1600" height="2400" alt="Guláš" loading="lazy" decoding="async"></picture></figure><figure data-r><picture><source type="image/webp" srcset="../img/rizek-800.webp 800w, ../img/rizek-1600.webp 1600w" sizes="(max-width:900px) 92vw, 40vw"><img src="../img/rizek-800.jpg" srcset="../img/rizek-800.jpg 800w, ../img/rizek-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 40vw" width="1600" height="899" alt="Řízek" loading="lazy" decoding="async"></picture></figure><blockquote class="s-cit" data-r><p>„Takový podnik by měl být na každém nádraží. Otevřeno v pracovní den již od 7 hodin a už nabízí snídaně.“</p><cite>hodnocení na Firmy.cz</cite></blockquote></section>
+  
+  
+  <nav class="dalsi wrap" aria-label="Další služby"><p>Další služby</p><ul><li><a href="../snidane/">Snídaně</a></li><li><a href="../minutky/">Hotová jídla a minutky</a></li><li><a href="../oslavy/">Oslavy a svatby</a></li><li><a href="../srazy/">Srazy spolužáků</a></li><li><a href="../smutecni-hostiny/">Smuteční hostiny</a></li></ul></nav>
+</main>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Denní menu", "description": "Polední menu každý všední den. Polévka a výběr hlavních jídel.", "provider": {"@id": "https://lanthir.cz/customer/nadrazni-restaurace-krnov/#firma"}, "url": "https://lanthir.cz/customer/nadrazni-restaurace-krnov/denni-menu/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Úvod", "item": "https://lanthir.cz/customer/nadrazni-restaurace-krnov/"}, {"@type": "ListItem", "position": 2, "name": "Denní menu", "item": "https://lanthir.cz/customer/nadrazni-restaurace-krnov/"}]}]}</script>
+<footer class="pata velka">
+  <div class="wrap mapa">
+    <div><p class="pt-n">Služby</p><ul><li><a href="../snidane/">Snídaně</a></li><li><a href="../denni-menu/">Denní menu</a></li><li><a href="../minutky/">Hotová jídla a minutky</a></li><li><a href="../oslavy/">Oslavy a svatby</a></li><li><a href="../srazy/">Srazy spolužáků</a></li><li><a href="../smutecni-hostiny/">Smuteční hostiny</a></li></ul></div>
+    <div><p class="pt-n">Blog</p><ul><li><a href="../blog/oslava-bez-starosti/">Oslava bez starostí</a></li><li><a href="../blog/jak-zorganizovat-sraz/">Jak zorganizovat sraz spolužáků</a></li><li><a href="../blog/obed-v-krnove/">Oběd u nádraží v Krnově</a></li><li><a href="../blog/">Všechny články</a></li></ul></div>
+    <div><p class="pt-n">Kontakt</p><ul><li><a href="../o-nas/">O nás</a></li><li><a href="../poptavka/">Nezávazná poptávka</a></li><li><a class="num" href="tel:+420725546735">725 546 735</a></li><li><a href="mailto:martinachylikova@seznam.cz">martinachylikova@seznam.cz</a></li></ul></div>
+    <div><p class="pt-n">Kde nás najdete</p><p>Nádražní 2418/3<br>794 01 Krnov<br>podle domluvy</p></div>
+  </div>
+  <div class="wrap in"><p>Nádražní restaurace</p><p>Fotka budovy je z katalogu Firmy.cz, ostatní jsou ilustrační (Unsplash).</p></div>
+</footer>
+<nav class="mbar" aria-label="Rychlý kontakt"><a class="mb-tel" href="tel:+420725546735"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zavolat</a><a class="mb-cta" href="../poptavka/">Poptávka</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/intro.js"></script>
+<script src="../js/web.js"></script>
+<script src="../js/nadrazni.js"></script>
+<script src="../js/menu.js"></script>
+</body>
+</html>

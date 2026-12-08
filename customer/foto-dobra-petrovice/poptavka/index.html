@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Poptávka focení – Foto Dobrá</title>
+<meta name="description" content="Napište, co chcete fotit a kdy. Ozvu se a domluvíme se na místě i pózách.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#2a1f18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%232a1f18'/%3E%3Ccircle cx='20' cy='13' r='7' fill='%23e9c8a4'/%3E%3Cpath d='M6 34c4-10 9-14 14-14s10 4 14 14z' fill='%23e9c8a4'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/instrument-serif-400-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/onest-300_700-normal-latin.woff2" crossorigin>
+<script>
+  try {
+    var q = location.search;
+    if (!/[?&]nointro/.test(q) && !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        (/[?&]intro=1/.test(q) || (!sessionStorage.getItem('intro-kd8') && !location.hash))) {
+      sessionStorage.setItem('intro-kd8', '1');
+      document.documentElement.classList.add('intro-on');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script src="../js/vt.js"></script>
+<link rel="stylesheet" href="../css/styl.css">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-ground"></div></div>
+
+<div class="ribbon">Nezávazný náhled nového webu od studia <b>Lanthir</b>. Líbí se Vám? <a href="mailto:michal.owczarzy@lanthir.cz">Napište nám</a></div>
+
+<header class="hlavicka">
+  <div class="in wrap">
+    <a class="logo" href="../" data-intro-land aria-label="Foto Dobrá, úvod"><svg viewBox="0 0 40 40" aria-hidden="true"><path class="d" pathLength="1" d="M8 30c4-10 8-14 12-14s8 4 12 14"/><circle class="d" pathLength="1" cx="20" cy="11" r="5"/><circle class="f" cx="31" cy="9" r="2"/></svg><span class="lt"><span class="w">Foto Dobrá</span><small class="f">fotografka Karviná a Ostrava</small></span></a>
+    <nav aria-label="Hlavní"><a href="../#fotky">Koho fotím</a><a href="../#kontakt">Kontakt</a></nav>
+    <a class="btn mini" href="./" aria-current="page" data-vt="poptavka"><span data-vt-el>Poptat</span></a>
+  </div>
+</header>
+<main class="p-main wrap">
+  <div class="p-hlava">
+    <h1 data-vt-cil="poptavka" data-h>Poptávka focení</h1>
+    <p class="lead" data-h>Napište, co chcete fotit a kdy. Ozvu se a domluvíme se na místě i pózách.</p>
+    <p class="p-navrh" id="p-navrh" hidden data-h></p>
+    <figure class="p-foto" data-h><picture><source type="image/webp" srcset="../img/fotoaparat-800.webp 800w, ../img/fotoaparat-1600.webp 1600w" sizes="(max-width:900px) 92vw, 36vw"><img src="../img/fotoaparat-800.jpg" srcset="../img/fotoaparat-800.jpg 800w, ../img/fotoaparat-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 36vw" width="1600" height="2400" alt="Fotoaparát v ruce" loading="lazy" decoding="async"></picture></figure>
+  </div>
+  <form class="p-form" id="pform" novalidate data-h data-multi="1">
+    <fieldset><legend>Co chcete fotit</legend><div class="cipy" id="co"><button type="button" class="cip" data-v="psi" aria-pressed="false">Pes</button><button type="button" class="cip" data-v="pary" aria-pressed="false">Pár</button><button type="button" class="cip" data-v="tehotenske" aria-pressed="false">Těhotenské</button><button type="button" class="cip" data-v="miminka" aria-pressed="false">Novorozenec</button><button type="button" class="cip" data-v="rodina" aria-pressed="false">Rodina</button><button type="button" class="cip" data-v="svatba" aria-pressed="false">Svatba</button></div></fieldset>
+    <label class="pole"><span>Kdy</span><input id="o-termin" class="o-x" data-l="Kdy" type="text" placeholder="Datum nebo období"></label>
+    <label class="pole"><span>Jméno</span><input id="jmeno" autocomplete="name"></label>
+    <label class="pole"><span>Telefon</span><input id="tel" type="tel" autocomplete="tel" inputmode="tel"></label>
+    <label class="pole"><span>Popis</span><textarea id="popis" rows="4" placeholder="Kde, kolik vás bude, nápady…"></textarea></label>
+    <div class="odeslat"><button class="btn" type="submit" data-kanal="sms">Poslat SMS</button><button class="btn obrys" type="submit" data-kanal="mail">Poslat e-mailem</button></div>
+  </form>
+</main>
+<footer class="pata">
+  <div class="wrap in"><p><b>Foto Dobrá</b> · Dolní Marklovice, 735 72 Petrovice u Karviné</p><p>Fotka miminka je z katalogu Firmy.cz, ostatní jsou ilustrační (Unsplash).</p></div>
+</footer>
+<nav class="mbar" aria-label="Rychlý kontakt"><a class="mb-tel" href="tel:+420777446562"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zavolat</a><a class="mb-cta" href="../poptavka/">Poptat</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../js/gsap.min.js"></script>
+<script src="../js/ScrollTrigger.min.js"></script>
+<script src="../js/intro.js"></script>
+<script src="../js/web.js"></script>
+<script src="../js/foto8.js"></script>
+</body>
+</html>

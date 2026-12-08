@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pneuservis Tomáš Fichna – auta a motorky, Bohumín</title>
+<meta name="description" content="Pneuservis osobních aut i motocyklů. Přezouvání, vyvážení, defekty. Za Městem 340, Nový Bohumín.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f1f36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230f1f36'/%3E%3Ccircle cx='20' cy='20' r='13' fill='none' stroke='%23ffcf3d' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" as="font" type="font/woff2" href="fonts/familjen-grotesk-400_600-normal-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/familjen-grotesk-500_700-normal-latin.woff2" crossorigin>
+<script>
+  try {
+    var q = location.search;
+    if (!/[?&]nointro/.test(q) && !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+        (/[?&]intro=1/.test(q) || (!sessionStorage.getItem('intro-tf8') && !location.hash))) {
+      sessionStorage.setItem('intro-tf8', '1');
+      document.documentElement.classList.add('intro-on');
+    }
+  } catch (e) {}
+  document.documentElement.classList.add('js');
+</script>
+<script src="js/vt.js"></script>
+<link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-ground"></div></div>
+
+<div class="ribbon">Nezávazný náhled nového webu od studia <b>Lanthir</b>. Líbí se Vám? <a href="mailto:michal.owczarzy@lanthir.cz">Napište nám</a></div>
+
+<header class="hlavicka">
+  <div class="in wrap">
+    <a class="logo" href="./" data-intro-land aria-label="Pneuservis Tomáš Fichna, úvod"><svg viewBox="0 0 40 40" aria-hidden="true"><circle class="d" pathLength="1" cx="20" cy="20" r="14"/><circle class="d" pathLength="1" cx="20" cy="20" r="6"/><path class="d" pathLength="1" d="M20 6v8M20 26v8M6 20h8M26 20h8"/><circle class="f" cx="20" cy="20" r="2"/></svg><span class="lt"><span class="w">Pneuservis Tomáš Fichna</span><small class="f">pneuservis aut a motorek</small></span></a>
+    <nav aria-label="Hlavní"><a href="#pneu">Rozměr pneu</a><a href="#sluzby">Služby</a><a href="#kontakt">Kontakt</a></nav>
+    <a class="btn mini" href="objednat/" data-vt="objednat"><span data-vt-el>Objednat se</span></a>
+  </div>
+</header><main>
+  <section class="hero v-split" aria-labelledby="h-uvod">
+    <div class="wrap in">
+      <div class="hero-txt"><h1 id="h-uvod" data-h>Pneuservis pro auta i&nbsp;motorky</h1><p class="lead" data-h>Tomáš Fichna, pneuservis Za Městem v Novém Bohumíně. Přezujeme auto i motorku a poradíme i nad rámec pneumatik.</p><div class="akce" data-h><a class="btn" href="objednat/" data-vt="objednat"><span data-vt-el>Objednat se</span> <svg class="sip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn obrys num" href="tel:+420731468018">731 468 018</a></div><ul class="duvera" data-h><li><b>5,0</b><span>z 28 hodnocení</span></li></ul><p class="stav" data-h><span class="tecka"></span><span class="stav-text">po–pá 8–12, 12:30–17</span></p></div>
+      <figure class="hero-foto" data-h><picture><source type="image/webp" srcset="img/provozovna-800.webp 800w, img/provozovna-1600.webp 1600w" sizes="(max-width:900px) 92vw, 50vw"><img src="img/provozovna-800.jpg" srcset="img/provozovna-800.jpg 800w, img/provozovna-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 50vw" width="1600" height="1067" alt="Pneuservis Za Městem 340" fetchpriority="high"></picture></figure>
+    </div>
+  </section>
+  <section class="pn-sek sekce wrap" id="pneu" aria-labelledby="h-pneu">
+    <div class="sek-hlava" data-r><h2 id="h-pneu">Jaký máte rozměr</h2><p class="sek-lead">Opište ho z boku pneumatiky. Ukážeme, co znamená, a pošlete ho s objednávkou.</p></div>
+    <div class="pn-box" data-r>
+      <div class="pn-ovl">
+        <label class="pole"><span>Rozměr z boku pneumatiky</span><input id="pn-in" value="205/55 R16 91V" autocomplete="off" spellcheck="false" inputmode="text" aria-describedby="pn-tip"></label>
+        <p class="pn-tip" id="pn-tip">Najdete ho na boku pneu, třeba 205/55 R16 91V.</p>
+        <dl class="pn-dl" id="pn-dl"></dl>
+        <p class="pn-sez" id="pn-sez"></p>
+      </div>
+      <div class="pn-vis">
+        <svg viewBox="0 0 320 320" aria-hidden="true"><circle class="pn-gu" id="pn-gu" cx="160" cy="160" r="140"/><circle class="pn-di" id="pn-di" cx="160" cy="160" r="86"/><circle class="pn-st" cx="160" cy="160" r="20"/>
+          <g class="pn-sr" id="pn-sr"></g><path class="pn-bo" id="pn-bo" d=""/></svg>
+        <a class="btn" id="pn-btn" href="objednat/" data-vt="poptavka"><span data-vt-el>Objednat s tímto rozměrem</span> <svg class="sip" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section><section class="sekce wrap" id="sluzby" aria-labelledby="h-sl"><div class="sek-hlava" data-r><h2 id="h-sl">Auto i motorka</h2></div><div class="sl-mriz n3"><article class="s1" data-r><figure><picture><source type="image/webp" srcset="img/prezuti-800.webp 800w, img/prezuti-1600.webp 1600w" sizes="(max-width:900px) 92vw, 44vw"><img src="img/prezuti-800.jpg" srcset="img/prezuti-800.jpg 800w, img/prezuti-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 44vw" width="1600" height="1063" alt="Přezutí" loading="lazy" decoding="async"></picture></figure><h3>Osobní auta</h3><p>Přezutí, vyvážení a defekty.</p></article><article data-r><figure><picture><source type="image/webp" srcset="img/moto-800.webp 800w, img/moto-1600.webp 1600w" sizes="(max-width:900px) 92vw, 26vw"><img src="img/moto-800.jpg" srcset="img/moto-800.jpg 800w, img/moto-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 26vw" width="1600" height="1067" alt="Motorka" loading="lazy" decoding="async"></picture></figure><h3>Motocykly</h3><p>Pneumatiky pro motorky, výměna i oprava.</p></article><article data-r><figure><picture><source type="image/webp" srcset="img/kola-800.webp 800w, img/kola-1600.webp 1600w" sizes="(max-width:900px) 92vw, 26vw"><img src="img/kola-800.jpg" srcset="img/kola-800.jpg 800w, img/kola-1600.jpg 1600w" sizes="(max-width:900px) 92vw, 26vw" width="1600" height="2395" alt="Kola" loading="lazy" decoding="async"></picture></figure><h3>Rada navíc</h3><p>Poradíme, co s pneumatikami, i když nejde jen o ně.</p></article></div></section>
+  <section class="recenze" aria-labelledby="h-rec">
+    <div class="wrap in"><h2 id="h-rec" data-r>5,0 z 28 hodnocení</h2><blockquote data-r class="r1"><p>„Rychlost, cena, pan tomu rozumí, i nad rámec pneu poradí.“</p><cite>Petr, Firmy.cz</cite></blockquote><blockquote data-r><p>„Naprostá spokojenost, doporučuji.“</p><cite>zákazník na Firmy.cz</cite></blockquote></div>
+  </section>
+  <section class="kontakt" id="kontakt" aria-labelledby="h-kontakt">
+    <div class="wrap in">
+      <div data-r><h2 id="h-kontakt">Kontakt</h2><p class="k-tel"><a class="num" href="tel:+420731468018">731 468 018</a></p><p><a class="odkaz" href="mailto:tfichna@seznam.cz">tfichna@seznam.cz</a></p></div>
+      <dl class="udaje" data-r><div><dt>Adresa</dt><dd>Za Městem 340, Bohumín</dd></div><div><dt>Otevřeno</dt><dd>po–pá 8–12, 12:30–17</dd></div><div><dt>Mapa</dt><dd><a class="odkaz" href="https://mapy.com/cs/?q=Za%20M%C4%9Bstem%20340%2C%20Bohum%C3%ADn" target="_blank" rel="noopener">Otevřít v Mapy.com</a></dd></div></dl>
+    </div>
+  </section>
+</main>
+
+<footer class="pata">
+  <div class="wrap in"><p><b>Pneuservis Tomáš Fichna</b> · Za Městem 340, 735 81 Bohumín</p><p>Fotka provozovny je z katalogu Firmy.cz, ostatní jsou ilustrační (Unsplash).</p></div>
+</footer>
+<nav class="mbar" aria-label="Rychlý kontakt"><a class="mb-tel" href="tel:+420731468018"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Zavolat</a><a class="mb-cta" href="objednat/">Objednat se</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/web.js"></script>
+<script src="js/pneuservis8.js"></script>
+</body>
+</html>
